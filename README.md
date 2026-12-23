@@ -1,5 +1,7 @@
 # film-workbench
 
+[![测试](https://github.com/ifmanzhang/film-workbench/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ifmanzhang/film-workbench/actions/workflows/tests.yml)
+
 > A Windows desktop workbench (PyQt6 + FFmpeg/MKVToolNix) for remuxing, transcoding, denoising and subtitling local video files, designed to never publish an output that silently lost tracks or HDR metadata.
 
 本地影视文件处理工具，应用界面名为 Film。它把 FFmpeg、MKVToolNix 等命令行工具组织成一个桌面应用：扫描媒体库、配置参数、预览画面、批量排队处理。
@@ -61,6 +63,8 @@
 | 预览 | 34 | 0 | 0 |
 | 字幕时间 / 校准 | 13 / 16 | 0 | 0 |
 | 媒体库、队列、TMDB | 10 | 0 | 1 |
+
+每次提交后，GitHub Actions 会在 Windows 上自动运行单元测试；其他套件需要外部工具，只在本机运行。
 
 单元测试以外的套件会真实调用外部工具处理数秒的合成样本，数字是检查项数，包含环境和数据安全检查。未执行的 1 项是 TMDB 在线匹配，需要 API Key。
 
